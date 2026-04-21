@@ -1,18 +1,30 @@
-# 05. Bab V Penutup
+# 🧩 Logic Blocks Definition: LogicSense
 
-Halaman ini berisi kesimpulan akhir dari seluruh proses pengembangan LogicSense dan saran untuk pengembangan di masa depan.
+Halaman ini mendefinisikan kategori dan fungsi blok yang akan dikembangkan. Desain blok mengikuti prinsip *Simplicity* agar lebih ramah anak dibandingkan standar Scratch.
 
-## 5.1 Kesimpulan
-Berdasarkan hasil pengembangan dan pengujian yang telah dilakukan selama masa Kerja Praktek, dapat disimpulkan bahwa:
-1. Platform **LogicSense** berhasil dikembangkan sebagai media pembelajaran pemrograman visual yang lebih intuitif bagi anak-anak.
-2. Integrasi antara **React.js** dan **Google Blockly** terbukti efektif dalam membangun sistem *block-based programming* yang stabil dan responsif.
-3. Penerapan indikator logika pada blok membantu dalam mengukur kemampuan berpikir komputasional (*computational thinking*) secara lebih terstruktur.
+## 1. Kategori Blok (Toolbox)
 
-## 5.2 Saran
-Untuk pengembangan lebih lanjut, disarankan:
-1. Penambahan fitur *Cloud Saving* agar anak-anak dapat menyimpan dan melanjutkan proyek mereka di perangkat yang berbeda.
-2. Penambahan aset multimedia (audio dan animasi) yang lebih beragam untuk meningkatkan aspek keterlibatan (*engagement*) pengguna.
-3. Integrasi dengan sistem manajemen pembelajaran (LMS) untuk memudahkan pengajar dalam memantau progres siswa secara *real-time*.
+### 🟢 Category: Gerakan (Motion)
+Blok untuk mengontrol aksi visual di layar.
+* **Blok Maju**: Menggerakkan karakter ke depan (input: angka).
+* **Blok Putar**: Mengubah arah karakter (input: 90°, 180°, dsb).
 
----
-*Catatan: Bab ini akan menjadi dasar bagi presentasi Seminar Hasil Kerja Praktek.*
+### 🟡 Category: Kontrol (Logic & Loops)
+Blok inti untuk melatih *Computational Thinking*.
+* **Blok Ulangi (Loop)**: Melakukan perintah yang sama berkali-kali.
+* **Blok Jika (If-Else)**: Logika pengambilan keputusan sederhana.
+
+### 🔵 Category: Logika Khusus (LogicSense Matrix)
+Blok unik yang terintegrasi dengan indikator kognitif lo.
+* **Blok Mulai**: Titik awal eksekusi program.
+* **Blok Selesai**: Penanda bahwa logika telah terpecahkan.
+
+## 2. Pemetaan Gejala ke Blok (Expert System Integration)
+Sesuai konsep awal lo tentang Sistem Pakar, setiap blok ini nantinya bisa mewakili cara anak menyelesaikan masalah:
+1. **Analisis**: Kemampuan anak memilih blok yang tepat.
+2. **Sekuensial**: Urutan blok yang disusun (apakah logis?).
+3. **Optimasi**: Apakah anak bisa pakai Loop daripada naruh blok yang sama berulang kali?
+
+## 3. Spesifikasi Visual (MDLC Approach)
+* **Warna**: Menggunakan warna kontras (Hijau untuk jalan, Merah untuk berhenti).
+* **Ikon**: Menggunakan ikon visual di samping teks untuk anak yang belum lancar membaca.
